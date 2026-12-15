@@ -1,10 +1,12 @@
 # 소재근
 
-프론트엔드 개발자를 준비하고 있습니다. 바텐더로 일하며 겪은 불편을 직접 웹 앱으로 만들어 풀고 있습니다.
+웹 개발자를 준비하고 있습니다. 프론트엔드를 주로 다뤘고 백엔드 API도 만들어 봤습니다. 분야를 가리지 않고 필요한 것을 배워서 만듭니다.
+
+바텐더로 일하며 겪은 불편을 직접 웹 앱으로 만들어 풀고 있습니다.
 
 - 엘리스 SW 엔지니어 트랙 7기 수료 (2023), 팀 프로젝트 두 번 모두 우수상
-- 주로 쓰는 기술: TypeScript, React, JavaScript, HTML/CSS
-- 써 본 기술: Node.js, Express, MongoDB, Supabase(PostgreSQL), React Native
+- 프론트엔드: TypeScript, React, JavaScript, HTML/CSS, React Native
+- 백엔드·데이터: Node.js, Express, MongoDB, Supabase(PostgreSQL)
 
 ## 프로젝트
 
