@@ -1,6 +1,8 @@
 # 안녕하세요, 소재근입니다 👋
 
-웹 개발자로 취업을 준비하고 있습니다. React와 TypeScript로 화면을 만들고, Node.js로 API를 만듭니다.
+### Web Developer
+
+웹 프론트엔드와 백엔드를 공부하고 있습니다.
 
 ## Tech Stack
 
